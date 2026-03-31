@@ -14,6 +14,7 @@ codex_list/
 myclawbot/
 paperclip/
 openclaw-admin/
+9router/
 
 # Generated reports assets if needed later
 reports/moltbook/node_modules/
